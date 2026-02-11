@@ -39,7 +39,6 @@ export default function SearchBox({ updateInfo }) {
   let handleSubmit = async (event) => {
     try {
       event.preventDefault();
-      console.log(city);
       setCity("");
       let newInfo = await getWeatherInfo({ updateInfo });
       updateInfo(newInfo);
@@ -62,7 +61,7 @@ export default function SearchBox({ updateInfo }) {
         <br></br>
         <br></br>
         <Button variant="contained" type="submit">
-          Submit
+          Search
         </Button>
         {err && <p style={{color:"red"}}>No such place exists!</p>}
       </form>
