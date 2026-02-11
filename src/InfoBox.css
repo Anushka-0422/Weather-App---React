@@ -1,0 +1,16 @@
+.infobox {
+    text-align: center;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.card :hover {
+    transform: scale(1.05);
+    transition: transform 0.09s ease-in-out;
+}
+
