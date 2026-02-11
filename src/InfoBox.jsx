@@ -4,22 +4,11 @@ import CardMedia from "@mui/material/CardMedia";
 import Typography from "@mui/material/Typography";
 import "./InfoBox.css";
 
-export default function InfoBox() {
+export default function InfoBox({ info }) {
   const initial_URL =
     "https://images.unsplash.com/photo-1641970304222-b2b332808a4b?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
-  let info = {
-    city: "Delhi",
-    country: "IN",
-    feelsLike: 26.3,
-    humidity: 23,
-    temperature: 26.3,
-    temperature_max: 26.3,
-    temperature_min: 26.3,
-    weather: "few clouds",
-  };
   return (
     <div className="infobox">
-      <h3>Weather Information - {info.weather}</h3>
       <div className="card">
         <Card sx={{ maxWidth: 345 }}>
           <CardMedia
